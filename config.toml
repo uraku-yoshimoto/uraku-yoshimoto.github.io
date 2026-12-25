@@ -51,3 +51,4 @@ x = ""
 [versions]
 "54651625" = "50721341"  # U.S. Dollar Dominance Revisited (IMF ER) <- The Myth of ... (NBER 33748)
 "54171723" = "50721275"  # Intra-firm, Japanese automobile exports (JIMF) <- NBER 32142
+"51510796" = "50721288"  # ERPT in Japanese imports, panel VAR (JJIE) <- NBER 32910
