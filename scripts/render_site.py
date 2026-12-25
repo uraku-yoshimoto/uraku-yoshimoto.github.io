@@ -134,9 +134,9 @@ def render(lang: str, data: dict, imgs: dict, cfg: dict, updated: dt.date) -> tu
     header = (
         f'<header class="top">'
         f'<div class="intro">{photo}<div>'
+        f'<ul class="positions">{pos_html}</ul>'
         f'<h1>{esc(name)}</h1>'
         f'<p class="alt" lang="{other(lang)}">{esc(alt_name)}</p>'
-        f'<ul class="positions">{pos_html}</ul>'
         f'</div></div>'
         + (f'<p class="bio">{esc(bio)}</p>' if bio else "")
         + f'<p class="links">{"".join(links)}</p>'
@@ -206,7 +206,7 @@ def render(lang: str, data: dict, imgs: dict, cfg: dict, updated: dt.date) -> tu
 <meta property="og:title" content="{esc(name)}">
 <meta property="og:description" content="{desc}">
 {f'<link rel="canonical" href="{esc(canonical)}">' if canonical else ''}
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="only light">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{root}assets/style.css?v={cfg.get('_asset_v', '')}">
 <script type="application/ld+json">{json.dumps(person, ensure_ascii=False)}</script>
