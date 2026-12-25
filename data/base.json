@@ -620,9 +620,8 @@
     "rm:is_open_access": true,
     "see_also": [
      {
-      "@id": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5473074",
       "label": "url",
-      "is_downloadable": true
+      "@id": "https://www.mof.go.jp/pri/research/discussion_paper/ron374.pdf"
      }
     ]
    },

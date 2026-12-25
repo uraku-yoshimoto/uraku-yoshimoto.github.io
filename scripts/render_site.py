@@ -5,6 +5,7 @@ import datetime as dt
 import json
 
 import entries as E
+import linkcheck
 from util import T, esc, fmt_long_date, other, pick
 
 LINK_NAMES = {"google_scholar": "Google Scholar", "orcid": "ORCID", "ssrn": "SSRN",
@@ -33,6 +34,7 @@ def page_paths(cfg: dict, lang: str) -> dict:
 # ----------------------------------------------------------------------------
 
 def link_list(links: list[tuple[str, str]]) -> str:
+    links = [(lab, u) for lab, u in links if u not in linkcheck.DEAD]
     if not links:
         return ""
     a = "".join(f'<a href="{esc(u)}" target="_blank" rel="noopener">{esc(lab)}</a>' for lab, u in links)

@@ -18,7 +18,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import entries  # noqa: E402
 import images  # noqa: E402
+import linkcheck  # noqa: E402
 import pdf  # noqa: E402
 import render_cv  # noqa: E402
 import render_site  # noqa: E402
@@ -81,6 +83,11 @@ def main() -> None:
     counts = {k: len(v) for k, v in data["sections"].items()}
     print(f"  {counts}")
     print(f"  content last changed: {updated.isoformat()}")
+
+    if not args.offline:
+        print("links …")
+        linkcheck.run({u for kind in ("published_papers", "books_etc", "misc")
+                       for it in data["sections"].get(kind, []) for _, u in entries.links(it)})
 
     print("images …")
     pics = images.discover(ROOT)
