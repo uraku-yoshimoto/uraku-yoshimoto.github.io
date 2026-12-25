@@ -1,0 +1,17 @@
+# ============================================================
+#  論文ごとの画像のキャプション(任意)
+#
+#  画像そのものは images/ フォルダに置く:
+#    images/<researchmap ID>/ に好きな枚数の PNG / JPG / WebP を入れる
+#    (ファイル名の順に並ぶので、01_painting.png, 02_fig1.png のように番号を付けると順番を決められる)
+#
+#  ID は researchmap の業績ページ URL の末尾の数字。
+#    例) https://researchmap.jp/uraku/published_papers/54651625  →  54651625
+#  ビルドすると images/papers.md に全論文の ID と画像の枚数が出る。
+#
+#  キャプションを付けたい画像だけ、下のように書く(日英で分けても、1つの文字列でもよい)。
+# ============================================================
+
+# [54651625]
+# "01_painting.png" = "AI-generated painting"
+# "02_fig3.png" = { en = "Figure 3: USD share by industry", ja = "図3: 業種別のドル建て比率" }

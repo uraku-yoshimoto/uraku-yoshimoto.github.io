@@ -1,0 +1,1590 @@
+{
+ "profile": {
+  "family_name": {
+   "ja": "吉元",
+   "ja-Kana": "ヨシモト",
+   "en": "Yoshimoto"
+  },
+  "given_name": {
+   "ja": "宇楽",
+   "ja-Kana": "ウラク",
+   "en": "Uraku"
+  },
+  "affiliations": [
+   {
+    "affiliation": {
+     "ja": "横浜国立大学",
+     "en": "Yokohama National University"
+    },
+    "section": {
+     "ja": "国際社会科学研究院",
+     "en": "Faculty of International Social Science"
+    },
+    "display_affiliation": "disclosed",
+    "display_job": "researchers_only"
+   },
+   {
+    "affiliation": {
+     "ja": "財務省",
+     "en": "Ministry of Finance"
+    },
+    "section": {
+     "ja": "財務総合政策研究所",
+     "en": "Policy Research Institute"
+    },
+    "job": {
+     "ja": "客員研究官",
+     "en": "Visiting Research Fellow"
+    },
+    "display_affiliation": "disclosed",
+    "display_job": "disclosed"
+   }
+  ],
+  "degrees": [
+   {
+    "degree": {
+     "ja": "博士（経済学）",
+     "en": "PhD(Economics)"
+    },
+    "degree_institution": {
+     "ja": "横浜国立大学",
+     "en": "Yokohama National University"
+    },
+    "degree_date": "2021-03",
+    "display_degree": "disclosed"
+   }
+  ]
+ },
+ "sections": {
+  "research_interests": [
+   {
+    "rm:id": "50722272",
+    "keyword": {
+     "ja": "為替レート",
+     "en": "Exchange Rate"
+    }
+   },
+   {
+    "rm:id": "50621351",
+    "keyword": {
+     "ja": "企業内貿易",
+     "en": "Intra-firm Trade"
+    }
+   },
+   {
+    "rm:id": "50621307",
+    "keyword": {
+     "ja": "インボイス通貨選択",
+     "en": "the Choice of Invoice Currency"
+    }
+   }
+  ],
+  "research_areas": [
+   {
+    "rm:id": "50621091",
+    "discipline_number": "A900",
+    "item_number": "A07040",
+    "discipline": {
+     "ja": "人文・社会",
+     "en": "Humanities & social sciences"
+    },
+    "research_field": {
+     "ja": "経済政策",
+     "en": "Economic policy"
+    }
+   },
+   {
+    "rm:id": "50621083",
+    "discipline_number": "A900",
+    "item_number": "A07060",
+    "discipline": {
+     "ja": "人文・社会",
+     "en": "Humanities & social sciences"
+    },
+    "research_field": {
+     "ja": "金融、ファイナンス",
+     "en": "Money and finance"
+    },
+    "research_keyword": {
+     "ja": "国際金融"
+    }
+   },
+   {
+    "rm:id": "50621018",
+    "discipline_number": "A900",
+    "item_number": "A07030",
+    "discipline": {
+     "ja": "人文・社会",
+     "en": "Humanities & social sciences"
+    },
+    "research_field": {
+     "ja": "経済統計",
+     "en": "Economic statistics"
+    }
+   }
+  ],
+  "research_experience": [
+   {
+    "rm:id": "53289843",
+    "from_date": "2026-04",
+    "to_date": "9999",
+    "affiliation": {
+     "ja": "財務省",
+     "en": "Ministry of Finance, Japan"
+    },
+    "section": {
+     "ja": "財務総合政策研究所",
+     "en": "Policy Research Institute"
+    },
+    "job": {
+     "ja": "客員研究官",
+     "en": "Visiting Research Fellow"
+    }
+   },
+   {
+    "rm:id": "50621301",
+    "from_date": "2025-04",
+    "to_date": "9999",
+    "affiliation": {
+     "ja": "横浜国立大学",
+     "en": "Yokohama National University"
+    },
+    "section": {
+     "ja": "大学院国際社会科学研究院",
+     "en": "Faculty of International Social Sciences"
+    },
+    "job": {
+     "ja": "講師",
+     "en": "Assistant Professor"
+    },
+    "address_country": "JPN"
+   },
+   {
+    "rm:id": "50621287",
+    "from_date": "2025-04",
+    "to_date": "2026-03",
+    "affiliation": {
+     "ja": "財務省",
+     "en": "Ministry of Finance"
+    },
+    "section": {
+     "ja": "財務総合政策研究所",
+     "en": "Policy Research Institute"
+    },
+    "job": {
+     "ja": "特別研究官",
+     "en": "Senior Research Fellow"
+    },
+    "address_country": "JPN"
+   },
+   {
+    "rm:id": "50617889",
+    "from_date": "2021-04",
+    "to_date": "2025-03",
+    "affiliation": {
+     "ja": "財務省",
+     "en": "Ministry of Finance"
+    },
+    "section": {
+     "ja": "財務総合政策研究所総務研究部",
+     "en": "Policy Research Institute"
+    },
+    "job": {
+     "ja": "研究官",
+     "en": "Economist"
+    },
+    "address_country": "JPN"
+   },
+   {
+    "rm:id": "50618049",
+    "from_date": "2018-04",
+    "to_date": "2019-09",
+    "affiliation": {
+     "ja": "横浜国立大学",
+     "en": "Yokohama National University"
+    },
+    "section": {
+     "ja": "経済学部",
+     "en": "College of Economics"
+    },
+    "job": {
+     "ja": "非常勤講師",
+     "en": "Lecturer"
+    }
+   }
+  ],
+  "education": [
+   {
+    "rm:id": "50618218",
+    "from_date": "2018-04",
+    "to_date": "2021-03",
+    "affiliation": {
+     "ja": "横浜国立大学",
+     "en": "Yokohama National University"
+    },
+    "department": {
+     "ja": "大学院国際社会科学府",
+     "en": "Graduate School of International Social Sciences"
+    },
+    "course": {
+     "ja": "経済学専攻",
+     "en": "Department of Economics"
+    }
+   },
+   {
+    "rm:id": "50618135",
+    "from_date": "2016-04",
+    "to_date": "2018-03",
+    "affiliation": {
+     "ja": "横浜国立大学",
+     "en": "Yokohama National University"
+    },
+    "department": {
+     "ja": "大学院国際社会科学府",
+     "en": "Graduate School of International Social Sciences"
+    },
+    "course": {
+     "ja": "経済学専攻",
+     "en": "Department of Economics"
+    },
+    "address_country": "JPN"
+   },
+   {
+    "rm:id": "50618076",
+    "from_date": "2012-04",
+    "to_date": "2016-03",
+    "affiliation": {
+     "ja": "横浜国立大学",
+     "en": "Yokohama National University"
+    },
+    "department": {
+     "ja": "経済学部",
+     "en": "College of Economics"
+    },
+    "course": {
+     "ja": "国際経済学科",
+     "en": "Department of International Economics"
+    },
+    "address_country": "JPN"
+   }
+  ],
+  "awards": [
+   {
+    "rm:id": "51984726",
+    "award_name": {
+     "ja": "第33回横浜経済学会賞 優秀賞"
+    },
+    "award_date": "2016-03"
+   },
+   {
+    "rm:id": "51984713",
+    "award_name": {
+     "ja": "第32回横浜経済学会賞 優秀賞"
+    },
+    "award_date": "2015-03"
+   }
+  ],
+  "published_papers": [
+   {
+    "rm:id": "54651625",
+    "paper_title": {
+     "en": "U.S. Dollar Dominance Revisited: New Findings from Japanese Firms’ Invoice Currency Choices"
+    },
+    "authors": {
+     "en": [
+      {
+       "name": "Uraku Yoshimoto"
+      },
+      {
+       "name": "Kiyotaka Sato"
+      },
+      {
+       "name": "Takatoshi Ito"
+      },
+      {
+       "name": "Junko Shimizu"
+      },
+      {
+       "name": "Yushi Yoshida"
+      },
+      {
+       "name": "Taiyo Yoshimi"
+      }
+     ]
+    },
+    "published_paper_owner_roles": [
+     "lead"
+    ],
+    "publisher": {
+     "en": "Springer Science and Business Media LLC"
+    },
+    "publication_date": "2026-08-31",
+    "publication_name": {
+     "en": "IMF Economic Review"
+    },
+    "referee": true,
+    "published_paper_type": "scientific_journal",
+    "is_international_journal": true,
+    "rm:is_open_access": false,
+    "identifiers": {
+     "doi": [
+      "10.1057/s41308-026-00331-3"
+     ],
+     "issn": [
+      "2041-4161"
+     ],
+     "e_issn": [
+      "2041-417X"
+     ]
+    },
+    "see_also": [
+     {
+      "label": "doi",
+      "@id": "https://doi.org/10.1057/s41308-026-00331-3",
+      "is_downloadable": false
+     },
+     {
+      "@id": "https://link.springer.com/content/pdf/10.1057/s41308-026-00331-3.pdf",
+      "label": "url",
+      "is_downloadable": false
+     },
+     {
+      "@id": "https://link.springer.com/article/10.1057/s41308-026-00331-3",
+      "label": "url",
+      "is_downloadable": false
+     }
+    ]
+   },
+   {
+    "rm:id": "54171723",
+    "paper_title": {
+     "en": "Invoice currency choice in intra-firm trade: a transaction-level analysis of Japanese automobile exports"
+    },
+    "authors": {
+     "en": [
+      {
+       "name": "Taiyo Yoshimi"
+      },
+      {
+       "name": "Uraku Yoshimoto"
+      },
+      {
+       "name": "Kiyotaka Sato"
+      },
+      {
+       "name": "Takatoshi Ito"
+      },
+      {
+       "name": "Junko Shimizu"
+      },
+      {
+       "name": "Yushi Yoshida"
+      }
+     ]
+    },
+    "publisher": {
+     "en": "Elsevier BV"
+    },
+    "publication_date": "2026-08",
+    "publication_name": {
+     "en": "Journal of International Money and Finance"
+    },
+    "volume": "167",
+    "starting_page": "103622",
+    "ending_page": "103622",
+    "languages": [
+     "eng"
+    ],
+    "referee": true,
+    "published_paper_type": "scientific_journal",
+    "is_international_journal": true,
+    "rm:is_open_access": false,
+    "identifiers": {
+     "doi": [
+      "10.1016/j.jimonfin.2026.103622"
+     ],
+     "issn": [
+      "0261-5606"
+     ]
+    },
+    "see_also": [
+     {
+      "label": "doi",
+      "@id": "https://doi.org/10.1016/j.jimonfin.2026.103622",
+      "is_downloadable": false
+     },
+     {
+      "@id": "https://www.sciencedirect.com/science/article/abs/pii/S0261560626001075",
+      "label": "url",
+      "is_downloadable": false
+     }
+    ]
+   },
+   {
+    "rm:id": "51510796",
+    "paper_title": {
+     "en": "Invoicing Currency and Exchange Rate Pass-Through in Japanese Imports: A Panel VAR Analysis"
+    },
+    "authors": {
+     "en": [
+      {
+       "name": "Taiyo YOSHIMI"
+      },
+      {
+       "name": "Uraku YOSHIMOTO"
+      },
+      {
+       "name": "Takatoshi ITO"
+      },
+      {
+       "name": "Kiyotaka SATO"
+      },
+      {
+       "name": "Junko SHIMIZU"
+      },
+      {
+       "name": "Yushi YOSHIDA"
+      }
+     ]
+    },
+    "publisher": {
+     "en": "Elsevier BV"
+    },
+    "publication_date": "2025-10",
+    "publication_name": {
+     "en": "Journal of the Japanese and International Economies"
+    },
+    "starting_page": "101391",
+    "ending_page": "101391",
+    "referee": true,
+    "published_paper_type": "scientific_journal",
+    "rm:is_open_access": false,
+    "identifiers": {
+     "doi": [
+      "10.1016/j.jjie.2025.101391"
+     ],
+     "issn": [
+      "0889-1583"
+     ]
+    },
+    "see_also": [
+     {
+      "label": "doi",
+      "@id": "https://doi.org/10.1016/j.jjie.2025.101391",
+      "is_downloadable": false
+     }
+    ]
+   },
+   {
+    "rm:id": "51984689",
+    "paper_title": {
+     "ja": "アベノミクスによる円安と輸出企業への影響 : 日本企業のパネルデータ分析",
+     "en": "The Impact of Abenomics-Induced Yen Depreciation on Exporting Firms: Evidence from Japanese Firm-Level Panel Data"
+    },
+    "authors": {
+     "ja": [
+      {
+       "name": "吉元宇楽"
+      }
+     ]
+    },
+    "publication_date": "2015-11",
+    "publication_name": {
+     "ja": "エコノミア",
+     "en": "Economia"
+    },
+    "volume": "66",
+    "number": "2",
+    "starting_page": "15",
+    "ending_page": "29",
+    "referee": true,
+    "invited": false,
+    "rm:is_open_access": false
+   }
+  ],
+  "misc": [
+   {
+    "rm:id": "52565407",
+    "paper_title": {
+     "en": "Protecting Subsidiaries from Exchange Rate Risk: The Role of Ownership Ratios in Invoice Currency Choices"
+    },
+    "authors": {
+     "en": [
+      {
+       "name": "Uraku Yoshimoto"
+      },
+      {
+       "name": "Kiyotaka Sato"
+      },
+      {
+       "name": "Taiyo Yoshimi"
+      },
+      {
+       "name": "Takatoshi Ito"
+      },
+      {
+       "name": "Junko Shimizu"
+      },
+      {
+       "name": "Yushi Yoshida"
+      }
+     ]
+    },
+    "published_paper_owner_roles": [
+     "lead",
+     "corresponding"
+    ],
+    "publication_date": "2026-02",
+    "publication_name": {
+     "en": "PRI Discussion Paper Series"
+    },
+    "volume": "No.26A-01",
+    "languages": [
+     "eng"
+    ],
+    "referee": false,
+    "rm:is_open_access": false
+   },
+   {
+    "rm:id": "51401430",
+    "paper_title": {
+     "en": "Intrafirm carry-along trade"
+    },
+    "authors": {
+     "en": [
+      {
+       "name": "Endoh Masahiro"
+      },
+      {
+       "name": "Uraku Yoshimoto"
+      },
+      {
+       "name": "Naoto Jinji"
+      },
+      {
+       "name": "Keiko Ito"
+      }
+     ]
+    },
+    "publication_date": "2025-10",
+    "publication_name": {
+     "en": "PRI Discussion Paper Series"
+    },
+    "number": "No.25A-08",
+    "rm:is_open_access": true,
+    "see_also": [
+     {
+      "@id": "https://www.mof.go.jp/pri/research/discussion_paper/ron384.pdf",
+      "label": "url",
+      "is_downloadable": true
+     }
+    ]
+   },
+   {
+    "rm:id": "50721503",
+    "paper_title": {
+     "en": "Invoice Currency Choice and its Determinants in Japanese Trade:New Evidence from Japanese Customs Data"
+    },
+    "authors": {
+     "en": [
+      {
+       "name": "Junko Shimizu"
+      },
+      {
+       "name": "Kiyotaka Sato"
+      },
+      {
+       "name": "Takatoshi Ito"
+      },
+      {
+       "name": "Taiyo Yoshimi"
+      },
+      {
+       "name": "Yushi Yoshida"
+      },
+      {
+       "name": "Uraku Yoshimoto"
+      }
+     ]
+    },
+    "publication_date": "2025-09",
+    "publication_name": {
+     "en": "SSRN"
+    },
+    "rm:is_open_access": true,
+    "see_also": [
+     {
+      "@id": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5473074",
+      "label": "url",
+      "is_downloadable": true
+     }
+    ]
+   },
+   {
+    "rm:id": "50721493",
+    "paper_title": {
+     "ja": "業種別から見たインボイス通貨選択の特徴"
+    },
+    "authors": {
+     "ja": [
+      {
+       "name": "清水順子"
+      },
+      {
+       "name": "伊藤隆敏"
+      },
+      {
+       "name": "佐藤清隆"
+      },
+      {
+       "name": "吉見太洋"
+      },
+      {
+       "name": "吉元宇楽"
+      }
+     ]
+    },
+    "publication_date": "2025-06",
+    "publication_name": {
+     "ja": "PRI Discussion Paper Series"
+    },
+    "number": "No.25A-01",
+    "referee": false,
+    "rm:is_open_access": true,
+    "see_also": [
+     {
+      "@id": "https://www.mof.go.jp/pri/research/discussion_paper/ron377.pdf",
+      "label": "url",
+      "is_downloadable": true
+     }
+    ]
+   },
+   {
+    "rm:id": "50721429",
+    "paper_title": {
+     "ja": "税関申告データから何がわかるのか？－インボイス通貨選択と為替レートのパススルー－"
+    },
+    "authors": {
+     "ja": [
+      {
+       "name": "清水順子"
+      },
+      {
+       "name": "伊藤隆敏"
+      },
+      {
+       "name": "佐藤清隆"
+      },
+      {
+       "name": "吉田裕司"
+      },
+      {
+       "name": "吉見太洋"
+      },
+      {
+       "name": "吉元宇楽"
+      }
+     ]
+    },
+    "publication_date": "2025-06",
+    "publication_name": {
+     "ja": "フィナンシャル・レビュー"
+    },
+    "volume": "2",
+    "number": "160",
+    "referee": false,
+    "rm:is_open_access": true,
+    "see_also": [
+     {
+      "@id": "https://www.mof.go.jp/pri/publication/financial_review/fr_list8/fr160.html",
+      "label": "url",
+      "is_downloadable": true
+     }
+    ]
+   },
+   {
+    "rm:id": "50965487",
+    "paper_title": {
+     "en": "Firms in Global Value Chains and Their Responses to Exchange Rate Changes"
+    },
+    "authors": {
+     "en": [
+      {
+       "name": "Keiko Ito"
+      },
+      {
+       "name": "Naoto Jinji"
+      },
+      {
+       "name": "Toshiyuki Matsuura"
+      },
+      {
+       "name": "Uraku Yoshimoto"
+      }
+     ]
+    },
+    "publication_date": "2025-05",
+    "publication_name": {
+     "en": "Keio-IES Discussion Paper Series"
+    },
+    "rm:is_open_access": true,
+    "see_also": [
+     {
+      "@id": "https://ies.keio.ac.jp/upload/DP2025-009_EN.pdf",
+      "label": "url",
+      "is_downloadable": true
+     }
+    ]
+   },
+   {
+    "rm:id": "50721341",
+    "paper_title": {
+     "en": "The Myth of U.S. Dollar Dominance in Japanese Exports: New Evidence from Japanese Customs Level Data"
+    },
+    "authors": {
+     "en": [
+      {
+       "name": "Uraku Yoshimoto"
+      },
+      {
+       "name": "Kiyotaka Sato"
+      },
+      {
+       "name": "Takatoshi Ito"
+      },
+      {
+       "name": "Junko Shimizu"
+      },
+      {
+       "name": "Yushi Yoshida"
+      },
+      {
+       "name": "Taiyo Yoshimi"
+      }
+     ]
+    },
+    "published_paper_owner_roles": [
+     "lead"
+    ],
+    "publication_date": "2025-05",
+    "publication_name": {
+     "en": "NBER Working Paper"
+    },
+    "number": "33748",
+    "rm:is_open_access": true,
+    "identifiers": {
+     "doi": [
+      "10.3386/w33748"
+     ]
+    },
+    "see_also": [
+     {
+      "label": "doi",
+      "@id": "https://doi.org/10.3386/w33748",
+      "is_downloadable": true
+     }
+    ]
+   },
+   {
+    "rm:id": "50721314",
+    "paper_title": {
+     "en": "Invoicing of Japanese Exports and Imports: Analysis of Granular Data by Industry and by Country"
+    },
+    "authors": {
+     "en": [
+      {
+       "name": "Junko Shimizu"
+      },
+      {
+       "name": "Uraku Yoshimoto"
+      },
+      {
+       "name": "Takatoshi Ito"
+      },
+      {
+       "name": "Kiyotaka Sato"
+      },
+      {
+       "name": "Yushi Yoshida"
+      },
+      {
+       "name": "Taiyo Yoshimi"
+      }
+     ]
+    },
+    "publisher": {
+     "en": "National Bureau of Economic Research"
+    },
+    "publication_date": "2025-05",
+    "publication_name": {
+     "en": "NBER Working Paper"
+    },
+    "number": "33826",
+    "rm:is_open_access": true,
+    "identifiers": {
+     "doi": [
+      "10.3386/w33826"
+     ]
+    },
+    "see_also": [
+     {
+      "label": "doi",
+      "@id": "https://doi.org/10.3386/w33826",
+      "is_downloadable": true
+     }
+    ]
+   },
+   {
+    "rm:id": "50721320",
+    "paper_title": {
+     "en": "A Test of Dominant Currency Hypothesis: Evidence From a Non-USD-non-Euro Country"
+    },
+    "authors": {
+     "en": [
+      {
+       "name": "Yushi Yoshida"
+      },
+      {
+       "name": "Takatoshi Ito"
+      },
+      {
+       "name": "Junko Shimizu"
+      },
+      {
+       "name": "Kiyotaka Sato"
+      },
+      {
+       "name": "Taiyo Yoshimi"
+      },
+      {
+       "name": "Uraku Yoshimoto"
+      }
+     ]
+    },
+    "publisher": {
+     "en": "National Bureau of Economic Research"
+    },
+    "publication_date": "2025-02",
+    "publication_name": {
+     "en": "NBER Working Paper"
+    },
+    "number": "33454",
+    "rm:is_open_access": true,
+    "identifiers": {
+     "doi": [
+      "10.3386/w33454"
+     ]
+    },
+    "see_also": [
+     {
+      "label": "doi",
+      "@id": "https://doi.org/10.3386/w33454",
+      "is_downloadable": true
+     }
+    ]
+   },
+   {
+    "rm:id": "50721726",
+    "paper_title": {
+     "ja": "タイにおけるインボイス通貨の変化に関するヒアリング調査 －何がバーツ建て取引増加の要因なのか？－"
+    },
+    "authors": {
+     "ja": [
+      {
+       "name": "清水順子"
+      },
+      {
+       "name": "伊藤隆敏"
+      },
+      {
+       "name": "佐藤清隆"
+      },
+      {
+       "name": "吉元宇楽"
+      }
+     ]
+    },
+    "publication_date": "2024-12",
+    "publication_name": {
+     "ja": "財務総研リサーチ・ペーパー"
+    },
+    "referee": false,
+    "rm:is_open_access": true,
+    "see_also": [
+     {
+      "@id": "https://www.mof.go.jp/pri/publication/research_paper_staff_report/research17.pdf",
+      "label": "url",
+      "is_downloadable": true
+     }
+    ]
+   },
+   {
+    "rm:id": "50721288",
+    "paper_title": {
+     "en": "Invoicing Currency and Exchange Rate Pass-Through in Japanese Imports: A Panel VAR Analysis"
+    },
+    "authors": {
+     "en": [
+      {
+       "name": "Taiyo Yoshimi"
+      },
+      {
+       "name": "Uraku Yoshimoto"
+      },
+      {
+       "name": "Takatoshi Ito"
+      },
+      {
+       "name": "Kiyotaka Sato"
+      },
+      {
+       "name": "Junko Shimizu"
+      },
+      {
+       "name": "Yushi Yoshida"
+      }
+     ]
+    },
+    "publisher": {
+     "en": "National Bureau of Economic Research"
+    },
+    "publication_date": "2024-09",
+    "publication_name": {
+     "en": "NBER Working Paper"
+    },
+    "number": "32910",
+    "rm:is_open_access": true,
+    "identifiers": {
+     "doi": [
+      "10.3386/w32910"
+     ]
+    },
+    "see_also": [
+     {
+      "label": "doi",
+      "@id": "https://doi.org/10.3386/w32910",
+      "is_downloadable": true
+     }
+    ]
+   },
+   {
+    "rm:id": "50721303",
+    "paper_title": {
+     "en": "Invoicing Currency Choice: Strategic Complementarities and Currency Matching"
+    },
+    "authors": {
+     "en": [
+      {
+       "name": "Yushi Yoshida"
+      },
+      {
+       "name": "Junko Shimizu"
+      },
+      {
+       "name": "Takatoshi Ito"
+      },
+      {
+       "name": "Kiyotaka Sato"
+      },
+      {
+       "name": "Taiyo Yoshimi"
+      },
+      {
+       "name": "Uraku Yoshimoto"
+      }
+     ]
+    },
+    "publisher": {
+     "en": "National Bureau of Economic Research"
+    },
+    "publication_date": "2024-03",
+    "publication_name": {
+     "en": "NBER Working Paper"
+    },
+    "number": "32276",
+    "rm:is_open_access": true,
+    "identifiers": {
+     "doi": [
+      "10.3386/w32276"
+     ]
+    },
+    "see_also": [
+     {
+      "label": "doi",
+      "@id": "https://doi.org/10.3386/w32276",
+      "is_downloadable": true
+     }
+    ]
+   },
+   {
+    "rm:id": "50721275",
+    "paper_title": {
+     "en": "Invoice Currency Choice in Intra-Firm Trade: A Transaction-Level Analysis of Japanese Automobile Exports"
+    },
+    "authors": {
+     "en": [
+      {
+       "name": "Taiyo Yoshimi"
+      },
+      {
+       "name": "Uraku Yoshimoto"
+      },
+      {
+       "name": "Kiyotaka Sato"
+      },
+      {
+       "name": "Takatoshi Ito"
+      },
+      {
+       "name": "Junko Shimizu"
+      },
+      {
+       "name": "Yushi Yoshida"
+      }
+     ]
+    },
+    "publisher": {
+     "en": "National Bureau of Economic Research"
+    },
+    "publication_date": "2024-02",
+    "publication_name": {
+     "en": "NBER Working Paper"
+    },
+    "number": "32142",
+    "rm:is_open_access": false,
+    "identifiers": {
+     "doi": [
+      "10.3386/w32142"
+     ]
+    },
+    "see_also": [
+     {
+      "label": "doi",
+      "@id": "https://doi.org/10.3386/w32142",
+      "is_downloadable": false
+     }
+    ]
+   },
+   {
+    "rm:id": "50721512",
+    "paper_title": {
+     "ja": "日本企業の貿易建値通貨選択－税関データを集計した各国別インボイス通貨シェアからわかること－"
+    },
+    "authors": {
+     "ja": [
+      {
+       "name": "清水順子"
+      },
+      {
+       "name": "伊藤隆敏"
+      },
+      {
+       "name": "佐藤清隆"
+      },
+      {
+       "name": "吉見太洋"
+      },
+      {
+       "name": "安藤健太"
+      },
+      {
+       "name": "吉元宇楽"
+      }
+     ]
+    },
+    "publication_date": "2022-12",
+    "publication_name": {
+     "ja": "PRI Discussion Paper Series"
+    },
+    "number": "No.22A-04",
+    "referee": false,
+    "rm:is_open_access": false
+   },
+   {
+    "rm:id": "50721707",
+    "paper_title": {
+     "ja": "税関の輸出入申告個票データで何がわかるのか ～国際貿易における海外の研究事例～"
+    },
+    "authors": {
+     "ja": [
+      {
+       "name": "吉元宇楽"
+      },
+      {
+       "name": "伊藤麟稀"
+      },
+      {
+       "name": "小澤駿弥"
+      }
+     ]
+    },
+    "publication_date": "2022-09",
+    "publication_name": {
+     "ja": "財務総研リサーチ・ペーパー"
+    },
+    "number": "12",
+    "referee": false,
+    "rm:is_open_access": true,
+    "see_also": [
+     {
+      "@id": "https://www.mof.go.jp/pri/publication/research_paper_staff_report/research12.pdf",
+      "label": "url",
+      "is_downloadable": true
+     }
+    ]
+   },
+   {
+    "rm:id": "50721398",
+    "paper_title": {
+     "ja": "日本企業の貿易建値通貨選択の決定要因"
+    },
+    "authors": {
+     "ja": [
+      {
+       "name": "佐藤清隆"
+      },
+      {
+       "name": "吉元宇楽"
+      }
+     ]
+    },
+    "publication_date": "2019-01",
+    "publication_name": {
+     "ja": "フィナンシャル・レビュー"
+    },
+    "volume": "1",
+    "number": "136",
+    "starting_page": "100",
+    "ending_page": "117",
+    "languages": [
+     "jpn"
+    ],
+    "referee": false,
+    "is_international_journal": false,
+    "is_international_collaboration": false,
+    "rm:is_open_access": true,
+    "see_also": [
+     {
+      "@id": "https://warp.ndl.go.jp/info:ndljp/pid/12985823/www.mof.go.jp/pri/publication/financial_review/fr_list7/r136/r136_06.pdf",
+      "label": "url",
+      "is_downloadable": true
+     }
+    ]
+   }
+  ],
+  "presentations": [
+   {
+    "rm:id": "55382989",
+    "presentation_title": {
+     "ja": "Currency Invoicing and the Allocation of Exchange Rate Risk",
+     "en": "Currency Invoicing and the Allocation of Exchange Rate Risk"
+    },
+    "presenters": {
+     "ja": [
+      {
+       "name": "Uraku Yoshimoto"
+      }
+     ]
+    },
+    "event": {
+     "ja": "名古屋学院大学",
+     "en": "Nagoya Gakuin University"
+    },
+    "publication_date": "2026-10-30",
+    "rm:is_open_access": false
+   },
+   {
+    "rm:id": "55389600",
+    "presentation_title": {
+     "ja": "Corporate Currency Risk Stance and Pricing-to-Market",
+     "en": "Corporate Currency Risk Stance and Pricing-to-Market"
+    },
+    "presenters": {
+     "ja": [
+      {
+       "name": "Uraku Yoshimoto"
+      }
+     ],
+     "en": [
+      {
+       "name": "Uraku Yoshimoto"
+      }
+     ]
+    },
+    "event": {
+     "ja": "福岡大学",
+     "en": "Fukuoka University"
+    },
+    "publication_date": "2026-10-17",
+    "rm:is_open_access": false
+   },
+   {
+    "rm:id": "53961780",
+    "presentation_title": {
+     "ja": "Corporate Risk Stance and Exchange Rate Pass-Through"
+    },
+    "event": {
+     "ja": "日本国際経済学会第15回春季大会"
+    },
+    "publication_date": "2026-06-06",
+    "rm:is_open_access": false
+   },
+   {
+    "rm:id": "53290231",
+    "presentation_title": {
+     "ja": "Protecting Subsidiaries from Exchange Rate Risk: The Role of Ownership Ratios in Invoice Currency Decisions",
+     "en": "Protecting Subsidiaries from Exchange Rate Risk: The Role of Ownership Ratios in Invoice Currency Decisions"
+    },
+    "presenters": {
+     "ja": [
+      {
+       "name": "Uraku Yoshimoto"
+      }
+     ]
+    },
+    "event": {
+     "ja": "MacroFinance Workshop 2026",
+     "en": "MacroFinance Workshop 2026"
+    },
+    "publication_date": "2026-03-03",
+    "rm:is_open_access": false
+   },
+   {
+    "rm:id": "53290253",
+    "presentation_title": {
+     "ja": "Protecting Subsidiaries from Exchange Rate Risk: The Role of Ownership Ratios in Invoice Currency Decisions",
+     "en": "Protecting Subsidiaries from Exchange Rate Risk: The Role of Ownership Ratios in Invoice Currency Decisions"
+    },
+    "presenters": {
+     "ja": [
+      {
+       "name": "Uraku Yoshimoto"
+      }
+     ]
+    },
+    "event": {
+     "ja": "French/Japanese Conference 2026 on International Economies",
+     "en": "French/Japanese Conference 2026 on International Economies"
+    },
+    "publication_date": "2026-03-01",
+    "from_event_date": "2026-02-28",
+    "to_event_date": "2026-03-01",
+    "languages": [
+     "eng"
+    ],
+    "presentation_type": "oral_presentation",
+    "rm:is_open_access": false
+   },
+   {
+    "rm:id": "53290292",
+    "presentation_title": {
+     "ja": "Protecting Subsidiaries from Exchange Rate Risk: The Role of Ownership Ratios in Invoice Currency Decisions",
+     "en": "Protecting Subsidiaries from Exchange Rate Risk: The Role of Ownership Ratios in Invoice Currency Decisions"
+    },
+    "event": {
+     "ja": "JSIE Next Generation Workshop"
+    },
+    "publication_date": "2025-12-12",
+    "presentation_type": "oral_presentation",
+    "rm:is_open_access": false
+   },
+   {
+    "rm:id": "53316633",
+    "presentation_title": {
+     "ja": "Protecting Subsidiaries from Exchange Rate Risk: The Role of Ownership Ratios in Invoice Currency Decisions",
+     "en": "Protecting Subsidiaries from Exchange Rate Risk: The Role of Ownership Ratios in Invoice Currency Decisions"
+    },
+    "event": {
+     "ja": "20th International Convention of the East Asian Economic Asociation",
+     "en": "20th International Convention of the East Asian Economic Asociation"
+    },
+    "publication_date": "2025-11-09",
+    "invited": false,
+    "rm:is_open_access": false
+   },
+   {
+    "rm:id": "53316885",
+    "presentation_title": {
+     "ja": "Protecting Subsidiaries from Exchange Rate Risk: The Role of Ownership Ratios in Invoice Currency Decisions",
+     "en": "Protecting Subsidiaries from Exchange Rate Risk: The Role of Ownership Ratios in Invoice Currency Decisions"
+    },
+    "event": {
+     "ja": "The RIETI-IWEP-CESSA Joint Workshop",
+     "en": "The RIETI-IWEP-CESSA Joint Workshop"
+    },
+    "publication_date": "2025-10-11",
+    "languages": [
+     "eng"
+    ],
+    "presentation_type": "oral_presentation",
+    "rm:is_open_access": false
+   },
+   {
+    "rm:id": "53316639",
+    "presentation_title": {
+     "ja": "Myth of U.S. Dollar Dominance in Japanese Exports -New Evidence from Japanese Customs Level Data-",
+     "en": "Myth of U.S. Dollar Dominance in Japanese Exports -New Evidence from Japanese Customs Level Data-"
+    },
+    "event": {
+     "ja": "19th International Convention of the East Asian Economic Asociation",
+     "en": "19th International Convention of the East Asian Economic Asociation"
+    },
+    "publication_date": "2024-11-01",
+    "languages": [
+     "eng"
+    ],
+    "presentation_type": "oral_presentation",
+    "rm:is_open_access": false
+   },
+   {
+    "rm:id": "53316648",
+    "presentation_title": {
+     "ja": "Myth of U.S. Dollar Dominance in Japanese Exports New Evidence from Japanese Customs Level Data",
+     "en": "Myth of U.S. Dollar Dominance in Japanese Exports New Evidence from Japanese Customs Level Data"
+    },
+    "event": {
+     "ja": "French/Japanese Conference on Asian and International Economies",
+     "en": "French/Japanese Conference on Asian and International Economies"
+    },
+    "publication_date": "2024-09-21",
+    "languages": [
+     "eng"
+    ],
+    "presentation_type": "oral_presentation",
+    "rm:is_open_access": false
+   },
+   {
+    "rm:id": "53673094",
+    "presentation_title": {
+     "ja": "Does Intra-Firm Trade Matter in Invoice Currency Choice?: Evidence from Japanese Export Firms"
+    },
+    "presenters": {
+     "ja": [
+      {
+       "name": "Uraku Yoshimoto"
+      }
+     ]
+    },
+    "event": {
+     "ja": "Summer Workshop on Economic Theory"
+    },
+    "publication_date": "2024-08-11",
+    "rm:is_open_access": false
+   },
+   {
+    "rm:id": "53316749",
+    "presentation_title": {
+     "ja": "Invoice Currency Choice: Strategic Complementarities and Currency Matching",
+     "en": "Invoice Currency Choice: Strategic Complementarities and Currency Matching"
+    },
+    "event": {
+     "ja": "Japan Economic Seminar",
+     "en": "Japan Economic Seminar"
+    },
+    "publication_date": "2024-02-02",
+    "languages": [
+     "eng"
+    ],
+    "presentation_type": "oral_presentation",
+    "rm:is_open_access": false
+   },
+   {
+    "rm:id": "53316893",
+    "presentation_title": {
+     "ja": "Exchange Rate Pass-Through and Export Competitiveness",
+     "en": "Exchange Rate Pass-Through and Export Competitiveness"
+    },
+    "event": {
+     "ja": "2018年度日本金融学会春季大会 専修大学"
+    },
+    "publication_date": "2018",
+    "rm:is_open_access": false
+   },
+   {
+    "rm:id": "53316809",
+    "presentation_title": {
+     "ja": "Exchange Rate Pass-Through and Export Competitiveness",
+     "en": "Exchange Rate Pass-Through and Export Competitiveness"
+    },
+    "event": {
+     "ja": "15th International Convention of the East Asian Economic Asociation",
+     "en": "15th International Convention of the East Asian Economic Asociation"
+    },
+    "publication_date": "2016-11-05",
+    "languages": [
+     "eng"
+    ],
+    "presentation_type": "oral_presentation",
+    "rm:is_open_access": false
+   }
+  ],
+  "teaching_experience": [
+   {
+    "rm:id": "50721891",
+    "subject_name": {
+     "ja": "経済統計",
+     "en": "Economic Statistics"
+    },
+    "institution_name": {
+     "ja": "横浜国立大学",
+     "en": "Yokohama National University"
+    },
+    "from_date": "2025-04",
+    "to_date": "9999"
+   },
+   {
+    "rm:id": "50721874",
+    "subject_name": {
+     "ja": "データ分析（R言語）"
+    },
+    "institution_name": {
+     "ja": "横浜国立大学（非常勤講師）"
+    },
+    "from_date": "2018-04",
+    "to_date": "2019-09"
+   }
+  ],
+  "association_memberships": [
+   {
+    "rm:id": "50621373",
+    "academic_society_name": {
+     "ja": "日本国際経済学会"
+    },
+    "from_date": "2023-10",
+    "to_date": "9999"
+   },
+   {
+    "rm:id": "50621369",
+    "academic_society_name": {
+     "ja": "日本金融学会"
+    },
+    "from_date": "2018-05",
+    "to_date": "9999"
+   },
+   {
+    "rm:id": "50621365",
+    "academic_society_name": {
+     "en": "The East Asian Economic Association"
+    },
+    "from_date": "2016-11",
+    "to_date": "9999"
+   }
+  ],
+  "research_projects": [
+   {
+    "rm:id": "50721764",
+    "research_project_title": {
+     "ja": "企業内貿易におけるマクロ経済ショックの影響",
+     "en": "Intra-firm Trade and the Impact of Macroeconomic Shocks"
+    },
+    "investigators": {
+     "ja": [
+      {
+       "name": "吉元 宇楽"
+      }
+     ]
+    },
+    "offer_organization": {
+     "ja": "日本学術振興会",
+     "en": "Japan Society for the Promotion of Science"
+    },
+    "system_name": {
+     "ja": "科学研究費助成事業",
+     "en": "Grants-in-Aid for Scientific Research"
+    },
+    "category": {
+     "ja": "若手研究",
+     "en": "Grant-in-Aid for Early-Career Scientists"
+    },
+    "institution_name": {
+     "ja": "財務省財務総合政策研究所(総務研究部)",
+     "en": "Ministry of Finance, Policy Research Institute"
+    },
+    "from_date": "2024-04-01",
+    "to_date": "2027-03-31",
+    "overall_grant_amount": {
+     "total_cost": "4680000",
+     "direct_cost": "3600000",
+     "indirect_cost": "1080000"
+    },
+    "identifiers": {
+     "grant_number": [
+      "24K16379"
+     ],
+     "national_grant_number": [
+      "JP24K16379"
+     ]
+    },
+    "see_also": [
+     {
+      "label": "kaken",
+      "@id": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-24K16379"
+     }
+    ]
+   },
+   {
+    "rm:id": "50721765",
+    "research_project_title": {
+     "ja": "日本の輸出企業の為替リスク管理とその決定要因：政府統計個票を用いたパネル分析"
+    },
+    "investigators": {
+     "ja": [
+      {
+       "name": "吉元 宇楽"
+      }
+     ]
+    },
+    "offer_organization": {
+     "ja": "日本学術振興会"
+    },
+    "system_name": {
+     "ja": "科学研究費助成事業"
+    },
+    "category": {
+     "ja": "研究活動スタート支援"
+    },
+    "institution_name": {
+     "ja": "財務省財務総合政策研究所(総務研究部)"
+    },
+    "from_date": "2021-08-30",
+    "to_date": "2023-03-31",
+    "overall_grant_amount": {
+     "total_cost": "2080000",
+     "direct_cost": "1600000",
+     "indirect_cost": "480000"
+    },
+    "description": {
+     "ja": "本研究課題は、変動相場移行後、様々な為替変動リスクに晒されてきた日本の輸出企業を対象に、複雑な貿易構造や為替戦略を加味した上で、輸出価格設定行動やその決定要因について分析を行う。具体的には、時変パラメータモデルを用いて輸出品目別の為替パススルー率を推計し、集計されていない個票データに基づく説明変数を構築して、為替パススルー率の決定要因を分析する。手法としてはまず、（1）品目固有の要素を考慮したうえで、輸出価格設定行動の変化を確認するために、時変パラメータとして為替レートパススルー率を輸出品目ごとに推計する。次に、（2）前段で推計したパススルー率を被説明変数として、パネル分析を行う。その際に、政府統計に使用される企業の個票データを輸出品目別に統合することで説明変数を構築する。本研究は、こうした国際的な生産連鎖を展開する日本企業の為替戦略を実証的に分析することで、先行研究にはない日本の輸出企業の価格設定行動の決定要因を研究し、マクロの経済現象への含意を導き出す。\n輸出品目間で大きく異なるパススルー率を活用し、政府統計の企業個票データによって構築したデータセットを活用して計量分析を行った。その結果、企業の非価格競争力の源泉と見なされている研究開発投資費用が為替パススルーに有意に影響を与えることが明らかになった。一方で、データ制約からこの因果関係を識別するようなIVなどのモデルを現状見出することができていない。GMMモデルなどを念頭にこの問題の解決に着手している。"
+    },
+    "identifiers": {
+     "grant_number": [
+      "21K20172"
+     ],
+     "national_grant_number": [
+      "JP21K20172"
+     ]
+    },
+    "see_also": [
+     {
+      "label": "kaken",
+      "@id": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-21K20172"
+     }
+    ]
+   }
+  ],
+  "academic_contribution": [
+   {
+    "rm:id": "53290122",
+    "academic_contribution_title": {
+     "ja": "日本国際経済学会第14回春季大会プログラム委員"
+    },
+    "academic_contribution_type": "academic_society_etc",
+    "academic_contribution_roles": [
+     "planning_etc"
+    ],
+    "from_event_date": "2026",
+    "to_event_date": "2026"
+   }
+  ]
+ }
+}

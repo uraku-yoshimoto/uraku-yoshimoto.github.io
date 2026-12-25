@@ -1,0 +1,47 @@
+# ============================================================
+#  サイト設定
+#  業績は researchmap と reports.toml から作るので、ここには
+#  紹介文・外部リンクなどだけを書く。
+# ============================================================
+
+[site]
+# researchmap のパーマリンク (https://researchmap.jp/uraku の "uraku")
+researchmap = "uraku"
+
+# 公開後のサイトURL (例: "https://ユーザー名.github.io/")。
+# CV に載せるのと、「最終更新日」の判定に使う。公開前は空でよい。
+url = "https://uraku-yoshimoto.github.io/"
+
+# トップページ (/) の言語。もう一方は /ja/ または /en/ に置かれる。
+default_lang = "en"
+
+# サイトと CV に載せるメールアドレス (空なら載せない)
+email = ""
+
+# 顔写真を載せる場合は assets/ に画像を置いてファイル名を書く (例: "photo.jpg")
+photo = ""
+
+# ページ下部に出す画像についての注記 (不要なら en / ja を "" にする)
+[image_note]
+en = "Paintings shown with the papers were generated with AI."
+ja = "論文に添えた絵画は AI で生成したものです。"
+
+# トップの紹介文。下書きなので自由に書き換えてください (空にすると非表示)。
+[bio]
+en = """
+I am an economist working on international finance and trade. My research studies how firms choose \
+invoice currencies, how exchange-rate movements pass through to trade prices, and how intra-firm trade \
+shapes these decisions, drawing on granular Japanese customs data.
+"""
+ja = """
+国際金融・国際貿易を研究しています。企業による貿易建値通貨(インボイス通貨)の選択、為替レートのパススルー、\
+企業内貿易がそれらの意思決定に与える影響について、日本の税関データなどの詳細なミクロデータを用いて分析しています。
+"""
+
+# 外部リンク。空のものは表示しない。
+[links]
+google_scholar = ""
+orcid = ""
+ssrn = ""
+github = ""
+x = ""

@@ -1,0 +1,26 @@
+# ============================================================
+#  学会発表・DP などの追記ファイル
+#
+#  researchmap に無い業績、またはまだ載せていない業績をここに足す。
+#  書き方は「GPTへの指示.md」を GPT に渡せば、報告するだけで作ってくれる。
+#  後から researchmap に同じものを登録しても、二重には表示されない。
+#
+#  種類: [[talk]] 発表 / [[dp]] DP・WP / [[paper]] 査読付き論文
+#        [[award]] 受賞 / [[grant]] 研究費 / [[position]] 職歴
+# ============================================================
+
+# --- 書き方の例(行頭の # を外すと有効になる) ---
+#
+# [[talk]]
+# title = "Title of the Talk"
+# event = { en = "Name of the Conference", ja = "学会の名前" }
+# date = "2027-03-05"
+#
+# [[dp]]
+# id = "dp-2027-example"
+# title = "Title of the Paper"
+# authors = ["Uraku Yoshimoto", "Kiyotaka Sato"]
+# series = "PRI Discussion Paper Series"
+# number = "No.27A-01"
+# date = "2027-02"
+# url = "https://example.org/paper.pdf"

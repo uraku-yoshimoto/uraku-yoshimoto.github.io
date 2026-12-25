@@ -1,0 +1,7 @@
+_site/
+.cache/
+images/papers.md
+__pycache__/
+*.pyc
+.claude/
+private/

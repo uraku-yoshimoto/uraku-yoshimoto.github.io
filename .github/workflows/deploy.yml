@@ -1,0 +1,65 @@
+# サイトと CV を作り直して GitHub Pages に公開する。
+#  - 毎日 03:00 (日本時間) に自動実行
+#  - main に push したとき (reports.toml・画像・設定を変えたとき) にも実行
+#  - Actions タブの "Run workflow" ボタンで手動実行も可能
+name: Build and deploy
+
+on:
+  schedule:
+    - cron: "0 18 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  actions: write # keepalive 用 (下記)
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow and Japanese fonts
+        run: |
+          pip install pillow
+          sudo apt-get update -q
+          sudo apt-get install -y -q fonts-noto-cjk
+
+      - name: Build site and CV
+        run: python scripts/build.py
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  # GitHub は 60 日間リポジトリに動きがないと定期実行を止めてしまうので、
+  # 定期実行のたびにこのワークフローを「有効」に戻しておく。
+  keepalive:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/deploy.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
