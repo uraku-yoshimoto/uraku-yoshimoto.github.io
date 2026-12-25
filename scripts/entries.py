@@ -25,26 +25,22 @@ def people(field, lang: str, me: set[str]) -> str:
     return ", ".join(out)
 
 
+PRI_DP = "https://www.mof.go.jp/pri/research/discussion_paper/"
+
+
 def links(it: dict) -> list[tuple[str, str]]:
-    """[(label, url)], at most one of each label: DOI, PDF, Link."""
-    out, seen_urls, seen_labels = [], set(), set()
-
-    def add(label, url):
-        if not url or url in seen_urls or label in seen_labels:
-            return
-        seen_urls.add(url)
-        seen_labels.add(label)
-        out.append((label, url))
-
-    for doi in (it.get("identifiers") or {}).get("doi", []):
-        add("DOI", f"https://doi.org/{doi}")
-    for s in it.get("see_also") or []:
-        url, lab = s.get("@id", ""), s.get("label", "")
-        if lab == "doi":
-            add("DOI", url)
-        elif lab == "url":
-            add("PDF" if url.lower().split("?")[0].endswith(".pdf") else "Link", url)
-    return out
+    """[(label, url)]: PDF only for PRI discussion papers, otherwise one link to the paper's own page."""
+    dois = (it.get("identifiers") or {}).get("doi", [])
+    urls = [s.get("@id", "") for s in it.get("see_also") or [] if s.get("label") == "url"]
+    is_pdf = lambda u: u.lower().split("?")[0].endswith(".pdf")
+    for u in urls:
+        if is_pdf(u) and u.startswith(PRI_DP) and not it.get("referee"):
+            return [("PDF", u)]
+    for doi in dois:
+        if doi.lower().startswith("10.3386/"):  # NBER's DOIs forward to a PDF that answers 403
+            return [("NBER", "https://www.nber.org/papers/" + doi.split("/", 1)[1])]
+        return [("DOI", f"https://doi.org/{doi}")]
+    return [("Link", u) for u in urls if u and not is_pdf(u)][:1]
 
 
 def _vol_pages(it: dict, lang: str) -> str:

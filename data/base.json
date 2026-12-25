@@ -543,7 +543,13 @@
      "eng"
     ],
     "referee": false,
-    "rm:is_open_access": false
+    "rm:is_open_access": false,
+    "see_also": [
+     {
+      "label": "url",
+      "@id": "https://www.mof.go.jp/pri/research/discussion_paper/ron385.pdf"
+     }
+    ]
    },
    {
     "rm:id": "51401430",
@@ -700,7 +706,12 @@
       "label": "url",
       "is_downloadable": true
      }
-    ]
+    ],
+    "identifiers": {
+     "doi": [
+      "10.57520/prifr.160.0_37"
+     ]
+    }
    },
    {
     "rm:id": "50965487",
@@ -730,9 +741,8 @@
     "rm:is_open_access": true,
     "see_also": [
      {
-      "@id": "https://ies.keio.ac.jp/upload/DP2025-009_EN.pdf",
       "label": "url",
-      "is_downloadable": true
+      "@id": "https://ies.keio.ac.jp/en/publications/25894/"
      }
     ]
    },
@@ -912,9 +922,8 @@
     "rm:is_open_access": true,
     "see_also": [
      {
-      "@id": "https://www.mof.go.jp/pri/publication/research_paper_staff_report/research17.pdf",
       "label": "url",
-      "is_downloadable": true
+      "@id": "https://www.mof.go.jp/pri/publication/research_paper_staff_report/2024.html"
      }
     ]
    },
@@ -1098,7 +1107,13 @@
     },
     "number": "No.22A-04",
     "referee": false,
-    "rm:is_open_access": false
+    "rm:is_open_access": false,
+    "see_also": [
+     {
+      "label": "url",
+      "@id": "https://www.mof.go.jp/pri/research/discussion_paper/ron348.pdf"
+     }
+    ]
    },
    {
     "rm:id": "50721707",
@@ -1127,9 +1142,8 @@
     "rm:is_open_access": true,
     "see_also": [
      {
-      "@id": "https://www.mof.go.jp/pri/publication/research_paper_staff_report/research12.pdf",
       "label": "url",
-      "is_downloadable": true
+      "@id": "https://www.mof.go.jp/pri/publication/research_paper_staff_report/2022.html"
      }
     ]
    },
@@ -1165,9 +1179,8 @@
     "rm:is_open_access": true,
     "see_also": [
      {
-      "@id": "https://warp.ndl.go.jp/info:ndljp/pid/12985823/www.mof.go.jp/pri/publication/financial_review/fr_list7/r136/r136_06.pdf",
       "label": "url",
-      "is_downloadable": true
+      "@id": "https://www.mof.go.jp/pri/publication/financial_review/fr_list7/fr136.htm"
      }
     ]
    }
