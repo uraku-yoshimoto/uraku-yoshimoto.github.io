@@ -155,14 +155,27 @@ def render(lang: str, data: dict, imgs: dict, cfg: dict, updated: dt.date) -> tu
         body.append(section(anchor, title, html))
         nav.append((anchor, nav_label))
 
+    # working-paper versions shown as links under the journal version
+    wps = {it.get("rm:id"): it for it in sec.get("misc", [])}
+    journal_ids = {it.get("rm:id") for it in sec.get("published_papers", [])}
+    versions = {j: w for j, w in cfg.get("versions", {}).items() if j in journal_ids and w in wps}
+
+    def item(maker, it):
+        p, pics = maker(it, lang, me), imgs.get(it.get("rm:id"), [])
+        wp = versions.get(it.get("rm:id"))
+        if wp:
+            p["links"] = p["links"] + [(t["version"].format("WP" if lab in ("PDF", "Link", "DOI") else lab), u)
+                                       for lab, u in E.links(wps[wp])]
+            pics = pics + imgs.get(wp, [])
+        return paper_item(p, pics, lang, root)
+
     for kind, anchor, title_key, nav_key, maker in (
             ("published_papers", "publications", "pubs", "nav_pubs", E.paper),
             ("books_etc", "books", "books", "books", E.book),
             ("misc", "working-papers", "wps", "nav_wps", E.paper)):
-        items = sec.get(kind, [])
+        items = [it for it in sec.get(kind, []) if kind != "misc" or it.get("rm:id") not in versions.values()]
         if items:
-            lis = "".join(paper_item(maker(it, lang, me), imgs.get(it.get("rm:id"), []), lang, root)
-                          for it in items)
+            lis = "".join(item(maker, it) for it in items)
             add(anchor, t[title_key], t[nav_key], f'<ol class="papers">{lis}</ol>')
 
     talks = [E.talk(it, lang, me) for it in sec.get("presentations", [])]

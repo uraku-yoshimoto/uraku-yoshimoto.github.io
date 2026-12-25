@@ -45,3 +45,9 @@ orcid = ""
 ssrn = ""
 github = ""
 x = ""
+
+# 査読誌版にまとめるワーキングペーパー版。 "査読誌版の ID" = "WP 版の ID" (ID は images/papers.md)
+# サイトでは査読誌版の下に「NBER版」などのリンクで出し、ワーキングペーパーの一覧からは外す。CV には両方載る。
+[versions]
+"54651625" = "50721341"  # U.S. Dollar Dominance Revisited (IMF ER) <- The Myth of ... (NBER 33748)
+"54171723" = "50721275"  # Intra-firm, Japanese automobile exports (JIMF) <- NBER 32142
