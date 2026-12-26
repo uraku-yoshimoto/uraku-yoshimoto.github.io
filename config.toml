@@ -52,3 +52,8 @@ x = ""
 "54651625" = "50721341"  # U.S. Dollar Dominance Revisited (IMF ER) <- The Myth of ... (NBER 33748)
 "54171723" = "50721275"  # Intra-firm, Japanese automobile exports (JIMF) <- NBER 32142
 "51510796" = "50721288"  # ERPT in Japanese imports, panel VAR (JJIE) <- NBER 32910
+
+# researchmap にある発表の会場名。 "発表の ID" = "会場名" または { en = "...", ja = "..." }
+# (researchmap の公開ページからは会場名を読めないため。reports.toml の発表は、そちらの venue に書く)
+[venues]
+# "53290231" = { en = "Venue", ja = "会場名" }

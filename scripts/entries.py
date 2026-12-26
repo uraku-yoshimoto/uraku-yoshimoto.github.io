@@ -1,6 +1,8 @@
 """Turn researchmap items into display-ready pieces (HTML-escaped), shared by the site and the CV."""
 from __future__ import annotations
 
+import re
+
 from util import esc, fmt_date, fmt_range, name_key, pick, year_of
 
 
@@ -93,6 +95,17 @@ def talk(it: dict, lang: str, me: set[str]) -> dict:
         "invited": bool(it.get("invited")),
         "links": links(it),
     }
+
+
+def talk_groups(items: list[dict], lang: str, me: set[str], venues: dict) -> list[dict]:
+    """Talks with the same title (ignoring case and punctuation) become one entry, newest first."""
+    groups: dict[str, dict] = {}
+    for it in items:
+        r = talk(it, lang, me)
+        r["venue"] = r["venue"] or esc(pick(venues.get(it.get("rm:id")), lang))
+        key = re.sub(r"[\W_]", "", pick(it.get("presentation_title"), "en")).casefold() or it.get("rm:id", "")
+        groups.setdefault(key, {"title": r["title"], "talks": []})["talks"].append(r)
+    return list(groups.values())
 
 
 def grant(it: dict, lang: str, me: set[str]) -> dict:

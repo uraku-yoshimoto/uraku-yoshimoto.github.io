@@ -74,6 +74,11 @@ h2 + h3 { margin-top: 0; }
 .p-authors, .p-venue { font-size: 15px; color: var(--text-2); }
 .p-links { margin-top: 2px; display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 14px; }
 
+.talks { gap: 20px; }
+.given { margin-top: 3px; display: grid; gap: 2px; font-size: 15px; color: var(--text-2); }
+.at::before { content: "·"; margin: 0 7px; }
+.at { color: var(--muted); display: inline-block; }
+
 .figs { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; }
 .thumb { display: block; border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; background: #fff; }
 .thumb:hover { border-color: var(--muted); }
@@ -116,6 +121,7 @@ footer { margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--rule);
   .page { margin-left: max(150px, calc(50% - 390px)); margin-right: 20px; }
 }
 @media (max-width: 600px) {
+  html { scroll-padding-top: 88px; }
   :root { --edge: 40px; }
   .page { margin: 0; padding: 20px 16px 48px 52px; }
   h1 { font-size: 31px; margin-top: 16px; }

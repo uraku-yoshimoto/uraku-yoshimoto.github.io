@@ -189,7 +189,7 @@ REPORT_KINDS = {
     "position": ("research_experience", {"job", "affiliation", "from"}),
 }
 OPTIONAL = {"id", "volume", "number", "pages", "doi", "url", "refereed", "invited", "section", "to",
-            "scheme", "grant_number"}
+            "scheme", "grant_number", "venue"}
 
 
 def _lang(v) -> dict:
@@ -221,6 +221,8 @@ def _report_record(kind: str, r: dict) -> dict:
     elif kind == "talk":
         rec.update({"presentation_title": title, "event": _lang(r["event"]),
                     "publication_date": r["date"], "invited": r.get("invited", False)})
+        if r.get("venue"):
+            rec["venue"] = _lang(r["venue"])
     elif kind == "award":
         rec.update({"award_name": title, "award_date": r["date"]})
     elif kind == "grant":

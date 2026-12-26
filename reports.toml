@@ -15,6 +15,7 @@
 # title = "Title of the Talk"
 # event = { en = "Name of the Conference", ja = "学会の名前" }
 # date = "2027-03-05"
+# venue = { en = "Venue", ja = "会場名" }
 #
 # [[dp]]
 # id = "dp-2027-example"

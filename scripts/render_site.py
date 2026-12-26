@@ -74,6 +74,16 @@ def rows(items: list[tuple[str, str, str]]) -> str:
     return f'<ul class="rows">{lis}</ul>'
 
 
+def talk_item(g: dict, t: dict) -> str:
+    """Title once, then one line per occasion: event · date · venue."""
+    lis = "".join(
+        f'<li><span class="event">{r["event"]}</span>'
+        + "".join(f'<span class="at">{x}</span>' for x in (esc(r["month"]), r["venue"]) if x)
+        + (f'<span class="tag">{t["invited"]}</span>' if r["invited"] else "") + "</li>"
+        for r in g["talks"])
+    return f'<li><p class="p-title">{g["title"]}</p><ul class="given">{lis}</ul></li>'
+
+
 def section(anchor: str, title: str, body: str) -> str:
     return f'<section id="{anchor}"><h2>{esc(title)}</h2>{body}</section>'
 
@@ -178,12 +188,10 @@ def render(lang: str, data: dict, imgs: dict, cfg: dict, updated: dt.date) -> tu
             lis = "".join(item(maker, it) for it in items)
             add(anchor, t[title_key], t[nav_key], f'<ol class="papers">{lis}</ol>')
 
-    talks = [E.talk(it, lang, me) for it in sec.get("presentations", [])]
+    talks = E.talk_groups(sec.get("presentations", []), lang, me, cfg.get("venues", {}))
     if talks:
         add("talks", t["talks"], t["nav_talks"],
-            rows([(r["month"], r["title"],
-                   r["event"] + (f' <span class="tag">{t["invited"]}</span>' if r["invited"] else ""))
-                  for r in talks]))
+            f'<ol class="papers talks">{"".join(talk_item(g, t) for g in talks)}</ol>')
     grants = [E.grant(it, lang, me) for it in sec.get("research_projects", [])]
     if grants:
         add("grants", t["grants"], t["nav_grants"],
