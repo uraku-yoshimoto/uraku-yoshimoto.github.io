@@ -23,8 +23,8 @@ photo = ""
 
 # ページ下部に出す画像についての注記 (不要なら en / ja を "" にする)
 [image_note]
-en = "Paintings shown with the papers were generated with AI."
-ja = "論文に添えた絵画は AI で生成したものです。"
+en = ""
+ja = ""
 
 # トップの紹介文。下書きなので自由に書き換えてください (空にすると非表示)。
 [bio]
