@@ -25,7 +25,7 @@ import pdf  # noqa: E402
 import render_cv  # noqa: E402
 import render_site  # noqa: E402
 import researchmap  # noqa: E402
-from util import LANGS, pick, stable_hash  # noqa: E402
+from util import esc, LANGS, pick, stable_hash  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -123,6 +123,15 @@ def main() -> None:
 
     (out / "meta.json").write_text(json.dumps({"hash": digest, "updated": updated.isoformat()}), encoding="utf-8")
     (out / "found.json").write_text(json.dumps(found, ensure_ascii=False), encoding="utf-8")
+    urls = render_site.page_urls(cfg)
+    if urls:  # for search engines
+        locs = "".join(f"<url><loc>{esc(u)}</loc><lastmod>{updated.isoformat()}</lastmod></url>\n"
+                       for u in urls.values())
+        (out / "sitemap.xml").write_text(
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{locs}</urlset>\n', encoding="utf-8")
+        base = cfg["site"]["url"].rstrip("/")
+        (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
 
     listing = write_paper_list(data, imgs)

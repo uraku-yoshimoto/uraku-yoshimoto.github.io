@@ -21,6 +21,21 @@ def names(profile: dict) -> dict:
     }
 
 
+def page_urls(cfg: dict) -> dict[str, str]:
+    """Public URL of each language's page; empty when no site URL is set."""
+    base = (cfg["site"].get("url") or "").rstrip("/")
+    return {la: f'{base}/{page_paths(cfg, la)["out"].removesuffix("index.html")}' for la in ("en", "ja")} if base else {}
+
+
+def alternates(cfg: dict) -> str:
+    """Tell search engines that the pages are translations of each other."""
+    urls = page_urls(cfg)
+    if not urls:
+        return ""
+    pairs = [*urls.items(), ("x-default", urls[cfg["site"].get("default_lang", "en")])]
+    return "\n".join(f'<link rel="alternate" hreflang="{la}" href="{esc(u)}">' for la, u in pairs)
+
+
 def page_paths(cfg: dict, lang: str) -> dict:
     """Relative paths so the site works from any URL (and from file://)."""
     at_root = lang == cfg["site"].get("default_lang", "en")
@@ -229,6 +244,7 @@ def render(lang: str, data: dict, imgs: dict, cfg: dict, updated: dt.date) -> tu
 <meta property="og:title" content="{esc(name)}">
 <meta property="og:description" content="{desc}">
 {f'<link rel="canonical" href="{esc(canonical)}">' if canonical else ''}
+{alternates(cfg)}
 <meta name="color-scheme" content="only light">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{root}assets/style.css?v={cfg.get('_asset_v', '')}">
