@@ -47,7 +47,8 @@ def _text(fragment: str) -> str:
 
 
 def _iso(text: str) -> str:
-    m = re.match(r"(\d{4})年(?:(\d{1,2})月)?(?:(\d{1,2})日)?", text)
+    # the whole text must be a date (or range): "2026年度○○学会" is an event name
+    m = re.fullmatch(r"(\d{4})年(?:(\d{1,2})月)?(?:(\d{1,2})日)?(?:\s*[-–~〜].*)?", text.strip())
     return "-".join(p if len(p) == 4 else p.zfill(2) for p in m.groups() if p) if m else ""
 
 
@@ -84,10 +85,9 @@ def _record(kind: str, ja: dict, en: dict | None) -> dict:
     def both(a: str, b: str) -> dict:
         if not a:
             return {}
-        out = {"ja" if JA.search(a) else "en": a}
-        if b and not JA.search(b):
-            out["en"] = b
-        return out
+        if b and not JA.search(b):  # both pages answered: keep what each of them shows
+            return {"ja": a, "en": b}
+        return {"ja" if JA.search(a) else "en": a}
 
     venue = both(segs[0] if segs else "", en_segs[0] if en_segs else "")
     title = both(ja["title"], en["title"] if en else "")
